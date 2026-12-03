@@ -1,0 +1,9 @@
+fastapi
+httpx
+langchain
+langchain-core
+langchain-deepseek
+langgraph
+pydantic-settings
+pytest
+uvicorn[standard]

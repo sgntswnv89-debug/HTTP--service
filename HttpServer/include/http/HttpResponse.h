@@ -19,7 +19,11 @@ public:
         k403Forbidden = 403,
         k404NotFound = 404,
         k409Conflict = 409,
+        k429TooManyRequests = 429,
         k500InternalServerError = 500,
+        k502BadGateway = 502,
+        k503ServiceUnavailable = 503,
+        k504GatewayTimeout = 504,
     };
 
     HttpResponse(bool close = true)

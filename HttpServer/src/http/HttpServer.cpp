@@ -3,6 +3,7 @@
 #include <any>
 #include <functional>
 #include <memory>
+#include <cassert>
 
 namespace http
 {

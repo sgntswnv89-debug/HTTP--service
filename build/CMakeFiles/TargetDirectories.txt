@@ -1,0 +1,3 @@
+/home/zhanshi/HttpServer/AiServer/build/CMakeFiles/learning_server.dir
+/home/zhanshi/HttpServer/AiServer/build/CMakeFiles/edit_cache.dir
+/home/zhanshi/HttpServer/AiServer/build/CMakeFiles/rebuild_cache.dir

@@ -3,6 +3,7 @@
 #include <map>
 #include <string>
 #include <unordered_map>
+#include <cassert>
 
 #include <muduo/base/Timestamp.h>
 
